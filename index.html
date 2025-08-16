@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Hongyi Li">
+    <meta name="description" content="Main page for the game.">
+    <title>Pop Balloon</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="scoreBoard">
+        <p>Game Rule:<button id="showRule" onclick="showRule()">Show Rules</button></p>
+        <p>
+            Mode:
+            <button id="easy" onclick="setEasy()">Easy</button>
+            <button id="medium" onclick="setMedium()">Medium</button>
+            <button id="hard" onclick="setHard()">Hard</button>
+        </p>
+        <p>Score: <span id="score">0</span>    |  Survive Time: <span id="sTime">0</span>  |  Balloon Missed: <span id="missNum">0</span></p>
+        <p>Best Score: <span id="bestScore">0</span> | Best Survive Time: <span id="bestTime">0</span></p>
+        <p><button id="gameStarter" onclick="startGame()">Start</button></p>
+    </div>
+    <div class="gameRule" id="gameRule">
+        <h3>Rules for Pop Balloon</h3>
+        <p>1.Balloons will come from bottom of the screen, click them to pop.</p>
+        <p>2.Red balloon moves slow, you will receive 1 point for each.</p>
+        <p>3.Blue balloon moves fast, you will receive 2 point for each.</p>
+        <p>4.Green balloon moves very fast, you will receive 5 point for each.</p>
+        <p>5.You can adjust game difficult level in mode, the default mode is easy</p>
+        <p>6.Game will when you miss 10 balloons</p>
+        <p>Good luck!</p>
+        <button id="closeRules" onclick="closeRule()">Got It!</button>
+    </div>
+    <div class="gameArea"></div>
+    <div class="gameOver" id="gameOver">
+        Game Over! <br>
+        Score received: <span id="finalScore"></span> <br>
+        Time survive: <span id="finalTime"></span> <br>
+    </div>
+    <script src="main.js"></script>
+</body>
+</html>
